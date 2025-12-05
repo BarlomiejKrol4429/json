@@ -1,1 +1,25 @@
-
+{
+    "pytania": [
+        {
+            "tresc": "Stolicą polski było:",
+            "odpa": "Wyjkowice",
+            "odpb": "Gniezno",
+            "odpc": "Kowno",
+            "poprawna": 1
+        },
+        {
+            "tresc": "Prezydentem polski był:",
+            "odpa": "Jarosław Kaczyński",
+            "odpb": "Nie Jarosław Kaczyński",
+            "odpc": "Jarosław Kaczyński",
+            "poprawna": 1
+        },
+        {
+            "tresc": "Kto jako pierwszy udokumentował przypadek homoseksualnej nekrofilii u kaczek i otrzymał za to nagrodę nobla: ",
+            "odpa": "Jeffrey Epstein",
+            "odpb": "Donald Trump",
+            "odpc": "Kees Moeliker",
+            "poprawna": 2
+        }
+    ]
+}
